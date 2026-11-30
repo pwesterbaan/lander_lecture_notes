@@ -50,7 +50,7 @@ Below are links to notes used at Lander University:
   </li><br></ul>
 
 <!---<a href="about_me">About me!</a>-->
-<span style="float:right">Last Modified: 2026-11-28T19:53</span>
+<span style="float:right">Last Modified: 2026-11-30T08:47</span>
 
 <script>
     // For anyone looking at this:
