@@ -50,7 +50,7 @@ Below are links to notes used at Lander University:
   </li><br></ul>
 
 <!---<a href="about_me">About me!</a>-->
-<span style="float:right">Last Modified: 2026-11-30T08:47</span>
+<span style="float:right">Last Modified: 2026-12-01T09:17</span>
 
 <script>
     // For anyone looking at this:
@@ -105,6 +105,7 @@ Below are links to notes used at Lander University:
       ["2026-11-11T10:00:00","math114Notes_7p1_annotated.pdf"],
       ["2026-11-16T10:00:00","math114Notes_7p2_annotated.pdf"],
       ["2026-11-20T10:00:00","math114Notes_7p3_annotated.pdf"],
+      ["2026-11-23T10:00:00","math114Notes_7p5_annotated.pdf"],
       ["3000-01-01T13:00:00","math114Notes_2p3_annotated.pdf"],
       ]
   show_links_by_date("math114_NoteKeys",releaseDatesList);
